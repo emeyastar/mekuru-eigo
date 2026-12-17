@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://eigo.mekuruapp.com/sitemap.xml
